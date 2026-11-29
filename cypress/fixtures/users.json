@@ -1,0 +1,15 @@
+{
+  "validPhonePrefix": "09",
+  "phoneLength": 10,
+  "invalidPhones": {
+    "wrongPrefix": "1234567890",
+    "tooShort": "096532633",
+    "tooLong": "09965326330",
+    "nonNumeric": "09abcd1234",
+    "spacesOnly": "          ",
+    "withSpaces": " 0996532633 "
+  },
+  "invalidPassword": "WrongPass123",
+  "specialCharsPassword": "P@ssw0rd!#$%",
+  "emptyValue": ""
+}
